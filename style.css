@@ -1,0 +1,289 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background: #1a1a2e;
+  color: #e0e0e0;
+  min-height: 100vh;
+  padding: 1rem;
+}
+
+header {
+  text-align: center;
+  padding: 1rem 0 0.5rem;
+}
+
+header h1 {
+  color: #fff;
+  font-size: 1.6rem;
+  letter-spacing: 0.05em;
+}
+
+#session-date {
+  color: #888;
+  font-size: 0.9rem;
+  margin-top: 0.25rem;
+}
+
+main {
+  max-width: 480px;
+  margin: 0 auto;
+}
+
+/* Cards */
+.card {
+  background: #16213e;
+  border-radius: 10px;
+  padding: 1rem;
+  margin-bottom: 0.75rem;
+}
+
+.card h2 {
+  color: #ccc;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin-bottom: 0.6rem;
+}
+
+/* Forms */
+.inline-form {
+  display: flex;
+  gap: 0.5rem;
+}
+
+input, select {
+  background: #0f3460;
+  border: 1px solid #1a1a4e;
+  color: #e0e0e0;
+  border-radius: 6px;
+  padding: 0.6rem 0.75rem;
+  font-size: 16px;
+  flex: 1;
+  min-width: 0;
+}
+
+input::placeholder {
+  color: #666;
+}
+
+input:focus, select:focus {
+  outline: none;
+  border-color: #e94560;
+}
+
+select {
+  cursor: pointer;
+}
+
+/* Buttons */
+button {
+  border: none;
+  border-radius: 6px;
+  padding: 0.6rem 1rem;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+  min-height: 44px;
+}
+
+.btn-primary {
+  background: #e94560;
+  color: #fff;
+}
+
+.btn-primary:active {
+  background: #c73a52;
+}
+
+.btn-accent {
+  background: #4ecca3;
+  color: #1a1a2e;
+}
+
+.btn-accent:active {
+  background: #3dab87;
+}
+
+.btn-danger {
+  background: transparent;
+  border: 2px solid #e94560;
+  color: #e94560;
+  width: 100%;
+}
+
+.btn-danger:active {
+  background: #e94560;
+  color: #fff;
+}
+
+.btn-secondary {
+  background: transparent;
+  color: #888;
+  padding: 0.4rem 0;
+  font-size: 0.9rem;
+}
+
+.btn-secondary:active {
+  color: #e0e0e0;
+}
+
+/* Start button (large) */
+#start-btn {
+  width: 100%;
+  padding: 1rem;
+  font-size: 1.1rem;
+  margin-bottom: 1.5rem;
+}
+
+/* Actions section */
+.actions {
+  background: transparent;
+  padding: 0.5rem 0;
+}
+
+/* Table */
+.table-wrap {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+
+th {
+  color: #888;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  text-align: left;
+  padding: 0.5rem 0.4rem;
+  border-bottom: 1px solid #1a1a4e;
+}
+
+td {
+  padding: 0.55rem 0.4rem;
+  border-bottom: 1px solid #0f1a30;
+}
+
+th:not(:first-child),
+td:not(:first-child) {
+  text-align: right;
+}
+
+tfoot td {
+  font-weight: 700;
+  border-top: 2px solid #1a1a4e;
+  border-bottom: none;
+  padding-top: 0.65rem;
+}
+
+.positive { color: #4ecca3; }
+.negative { color: #e94560; }
+.muted { color: #666; }
+
+/* Balance indicator */
+#balance-indicator {
+  text-align: center;
+  font-size: 0.85rem;
+  margin-top: 0.75rem;
+  padding: 0.4rem;
+  border-radius: 6px;
+}
+
+#balance-indicator.balanced {
+  color: #4ecca3;
+  background: rgba(78, 204, 163, 0.1);
+}
+
+#balance-indicator.unbalanced {
+  color: #e94560;
+  background: rgba(233, 69, 96, 0.1);
+}
+
+#balance-indicator.pending {
+  color: #888;
+}
+
+/* Error messages */
+.error {
+  color: #e94560;
+  font-size: 0.8rem;
+  margin-top: 0.4rem;
+}
+
+/* Past sessions */
+#past-sessions h3 {
+  color: #888;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  margin-bottom: 0.5rem;
+}
+
+.past-session-item {
+  background: #16213e;
+  border-radius: 8px;
+  padding: 0.75rem 1rem;
+  margin-bottom: 0.5rem;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.past-session-item:active {
+  background: #1a2a4e;
+}
+
+.past-session-item .date {
+  font-weight: 600;
+}
+
+.past-session-item .info {
+  color: #888;
+  font-size: 0.85rem;
+}
+
+/* Past session detail */
+#past-session-detail {
+  margin-top: 0.5rem;
+}
+
+#detail-title {
+  color: #fff;
+  font-size: 1.1rem;
+  margin: 0.75rem 0;
+}
+
+/* Player name in table (with remove buy-in button) */
+.player-buyins {
+  font-size: 0.75rem;
+  color: #666;
+}
+
+.undo-buyin {
+  background: none;
+  border: none;
+  color: #666;
+  font-size: 0.7rem;
+  padding: 0.1rem 0.3rem;
+  min-height: auto;
+  cursor: pointer;
+}
+
+.undo-buyin:hover {
+  color: #e94560;
+}
+
+/* Utility */
+.hidden {
+  display: none !important;
+}

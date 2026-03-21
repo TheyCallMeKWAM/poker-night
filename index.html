@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Poker Night Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Poker Night</h1>
+    <p id="session-date" class="hidden"></p>
+  </header>
+
+  <main>
+    <!-- No active session view -->
+    <div id="no-session">
+      <button id="start-btn" class="btn-primary">Start New Poker Night</button>
+      <div id="past-sessions"></div>
+    </div>
+
+    <!-- Active session view -->
+    <div id="active-session" class="hidden">
+      <!-- Add Player -->
+      <section class="card">
+        <h2>Add Player</h2>
+        <form id="add-player-form" class="inline-form">
+          <input type="text" id="player-name" placeholder="Player name" autocomplete="off" required>
+          <button type="submit" class="btn-primary">Add</button>
+        </form>
+        <p id="player-error" class="error hidden"></p>
+      </section>
+
+      <!-- Add Buy-in -->
+      <section class="card">
+        <h2>Buy-In</h2>
+        <form id="buy-in-form" class="inline-form">
+          <select id="buy-in-player" required>
+            <option value="">Player</option>
+          </select>
+          <input type="number" id="buy-in-amount" placeholder="Amount" min="0.01" step="0.01" inputmode="decimal" required>
+          <button type="submit" class="btn-primary">Add</button>
+        </form>
+      </section>
+
+      <!-- Cash Out -->
+      <section class="card">
+        <h2>Cash Out</h2>
+        <form id="cash-out-form" class="inline-form">
+          <select id="cash-out-player" required>
+            <option value="">Player</option>
+          </select>
+          <input type="number" id="cash-out-amount" placeholder="Amount" min="0" step="0.01" inputmode="decimal" required>
+          <button type="submit" class="btn-accent">Cash Out</button>
+        </form>
+      </section>
+
+      <!-- Summary Table -->
+      <section class="card">
+        <h2>Summary</h2>
+        <div class="table-wrap">
+          <table id="summary-table">
+            <thead>
+              <tr>
+                <th>Player</th>
+                <th>Buy-ins</th>
+                <th>Cashout</th>
+                <th>Net</th>
+              </tr>
+            </thead>
+            <tbody id="summary-body"></tbody>
+            <tfoot id="summary-foot"></tfoot>
+          </table>
+        </div>
+        <p id="balance-indicator"></p>
+      </section>
+
+      <!-- Session Actions -->
+      <section class="card actions">
+        <button id="end-session-btn" class="btn-danger">End Session</button>
+      </section>
+    </div>
+
+    <!-- Past session detail view -->
+    <div id="past-session-detail" class="hidden">
+      <button id="back-btn" class="btn-secondary">&larr; Back</button>
+      <h2 id="detail-title"></h2>
+      <div class="table-wrap">
+        <table id="detail-table">
+          <thead>
+            <tr>
+              <th>Player</th>
+              <th>Buy-ins</th>
+              <th>Cashout</th>
+              <th>Net</th>
+            </tr>
+          </thead>
+          <tbody id="detail-body"></tbody>
+          <tfoot id="detail-foot"></tfoot>
+        </table>
+      </div>
+    </div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
